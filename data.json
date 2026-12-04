@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T11:01:21.741300+00:00",
+  "generated_at": "2026-12-04T15:52:19.717487+00:00",
   "markets": {
     "usdkrw": {
       "symbol": "FX_USDKRW",
-      "price": 1323.1,
-      "day_pct": 0.16,
-      "week_pct": -0.8839613454191486,
-      "month_pct": -1.3642463098255675,
-      "year_low": 1321.0,
+      "price": 1318.2,
+      "day_pct": -0.21,
+      "week_pct": -1.2510300397033491,
+      "month_pct": -1.7295363053526192,
+      "year_low": 1318.2,
       "year_high": 1388.3,
       "history": [
         {
@@ -252,10 +252,10 @@
         },
         {
           "date": "2026-12-04",
-          "close": 1323.1
+          "close": 1318.2
         }
       ],
-      "source_updated_at": "2026-12-04T11:01:22.549658+00:00",
+      "source_updated_at": "2026-12-04T15:52:20.685117+00:00",
       "fresh": true,
       "source": "NAVER",
       "name": "USD/KRW",
@@ -264,17 +264,13 @@
     },
     "sp500": {
       "symbol": ".INX",
-      "price": 7405.98,
-      "day_pct": 0.06377292515056254,
-      "week_pct": 3.1074319413931573,
-      "month_pct": -2.1527509869307737,
+      "price": 7325.86,
+      "day_pct": -1.0818284683458468,
+      "week_pct": 0.38876380782981723,
+      "month_pct": -4.718141877215942,
       "year_low": 6910.39,
       "year_high": 7818.93,
       "history": [
-        {
-          "date": "2026-07-29",
-          "close": 7316.15
-        },
         {
           "date": "2026-07-30",
           "close": 7437.63
@@ -630,9 +626,13 @@
         {
           "date": "2026-12-03",
           "close": 7405.98
+        },
+        {
+          "date": "2026-12-04",
+          "close": 7325.86
         }
       ],
-      "source_updated_at": "2026-12-03",
+      "source_updated_at": "2026-12-04",
       "fresh": true,
       "source": "NAVER",
       "name": "S&P 500",
@@ -641,17 +641,13 @@
     },
     "nasdaq": {
       "symbol": ".IXIC",
-      "price": 24773.019,
-      "day_pct": 0.3402606795282148,
-      "week_pct": 5.03360877870509,
-      "month_pct": -2.3608299997055715,
+      "price": 24227.298,
+      "day_pct": -2.2028845172241684,
+      "week_pct": 0.4053047100022855,
+      "month_pct": -5.864100548508655,
       "year_low": 22617.733,
       "year_high": 27599.886,
       "history": [
-        {
-          "date": "2026-07-29",
-          "close": 24442.942
-        },
         {
           "date": "2026-07-30",
           "close": 25122.177
@@ -1007,9 +1003,13 @@
         {
           "date": "2026-12-03",
           "close": 24773.019
+        },
+        {
+          "date": "2026-12-04",
+          "close": 24227.298
         }
       ],
-      "source_updated_at": "2026-12-03",
+      "source_updated_at": "2026-12-04",
       "fresh": true,
       "source": "NAVER",
       "name": "NASDAQ",
@@ -1018,17 +1018,13 @@
     },
     "sox": {
       "symbol": ".SOX",
-      "price": 10002.294,
-      "day_pct": 3.9005392967151886,
-      "week_pct": 13.98804904282256,
-      "month_pct": -5.642260911762175,
+      "price": 9366.88,
+      "day_pct": -6.352682694589873,
+      "week_pct": 1.961247045458947,
+      "month_pct": -8.781813078909872,
       "year_low": 8408.59,
-      "year_high": 14246.961,
+      "year_high": 13353.279,
       "history": [
-        {
-          "date": "2026-07-29",
-          "close": 10447.489
-        },
         {
           "date": "2026-07-30",
           "close": 11302.988
@@ -1384,9 +1380,13 @@
         {
           "date": "2026-12-03",
           "close": 10002.294
+        },
+        {
+          "date": "2026-12-04",
+          "close": 9366.88
         }
       ],
-      "source_updated_at": "2026-12-03",
+      "source_updated_at": "2026-12-04",
       "fresh": true,
       "source": "NAVER",
       "name": "PHLX 반도체",
@@ -2149,10 +2149,10 @@
     },
     "gold": {
       "symbol": "GCcv1",
-      "price": 3638.5,
-      "day_pct": -2.81,
-      "week_pct": 0.11832040063839422,
-      "month_pct": -10.07389832184078,
+      "price": 3728.9,
+      "day_pct": -0.4,
+      "week_pct": 2.605800451268503,
+      "month_pct": -7.839648056152837,
       "year_low": 3505.1,
       "year_high": 4419.2,
       "history": [
@@ -2398,10 +2398,10 @@
         },
         {
           "date": "2026-12-04",
-          "close": 3638.5
+          "close": 3728.9
         }
       ],
-      "source_updated_at": "2026-12-04T11:01:26.413623+00:00",
+      "source_updated_at": "2026-12-04T15:52:24.712508+00:00",
       "fresh": true,
       "source": "NAVER",
       "name": "Gold",
@@ -2410,10 +2410,10 @@
     },
     "silver": {
       "symbol": "SIcv1",
-      "price": 43.53,
-      "day_pct": -6.16,
-      "week_pct": 0.7405693126591117,
-      "month_pct": -16.56124209315699,
+      "price": 45.55,
+      "day_pct": -1.81,
+      "week_pct": 5.415413098819699,
+      "month_pct": -12.689285029710573,
       "year_low": 39.47,
       "year_high": 67.43,
       "history": [
@@ -2659,10 +2659,10 @@
         },
         {
           "date": "2026-12-04",
-          "close": 43.53
+          "close": 45.55
         }
       ],
-      "source_updated_at": "2026-12-04T11:01:26.413741+00:00",
+      "source_updated_at": "2026-12-04T15:52:24.712582+00:00",
       "fresh": true,
       "source": "NAVER",
       "name": "Silver",
@@ -6470,9 +6470,9 @@
   "derived": {
     "jpykrw100": {
       "name": "100 JPY/KRW",
-      "price": 821.37,
+      "price": 821.08,
       "unit": "원",
-      "day_pct": -0.01
+      "day_pct": -0.05
     }
   },
   "manual_funds": [
