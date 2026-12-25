@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T02:29:43.938420+00:00",
+  "generated_at": "2026-12-25T14:42:27.434899+00:00",
   "markets": {
     "usdkrw": {
       "symbol": "FX_USDKRW",
-      "price": 1334.0,
-      "day_pct": -0.34,
-      "week_pct": -0.8399613469114664,
-      "month_pct": -0.8473316485803517,
+      "price": 1339.5,
+      "day_pct": 0.07,
+      "week_pct": -0.43113060283951343,
+      "month_pct": -0.43853129180913,
       "year_low": 1312.8,
       "year_high": 1388.3,
       "history": [
@@ -316,10 +316,10 @@
         },
         {
           "date": "2026-12-25",
-          "close": 1334.0
+          "close": 1339.5
         }
       ],
-      "source_updated_at": "2026-12-25T02:29:44.790488+00:00",
+      "source_updated_at": "2026-12-25T14:42:28.371382+00:00",
       "fresh": true,
       "source": "NAVER",
       "name": "USD/KRW",
@@ -2213,10 +2213,10 @@
     },
     "gold": {
       "symbol": "GCcv1",
-      "price": 3651.5,
-      "day_pct": -0.0191665297628818,
-      "week_pct": -0.6313440552970229,
-      "month_pct": 4.176770990841927,
+      "price": 3646.7,
+      "day_pct": -0.1505941624226459,
+      "week_pct": -0.7619669632895176,
+      "month_pct": 4.039827679666774,
       "year_low": 3505.1,
       "year_high": 4419.2,
       "history": [
@@ -2526,10 +2526,10 @@
         },
         {
           "date": "2026-12-25",
-          "close": 3651.5
+          "close": 3646.7
         }
       ],
-      "source_updated_at": "2026-12-25T02:29:48.451454+00:00",
+      "source_updated_at": "2026-12-25T14:42:32.006034+00:00",
       "fresh": true,
       "source": "NAVER",
       "name": "Gold",
@@ -2538,10 +2538,10 @@
     },
     "silver": {
       "symbol": "SIcv1",
-      "price": 42.81,
-      "day_pct": 0.2341372044017742,
-      "week_pct": -0.07002801120448154,
-      "month_pct": 8.462123131492284,
+      "price": 42.75,
+      "day_pct": 0.09365488176071857,
+      "week_pct": -0.21008403361345573,
+      "month_pct": 8.310108943501394,
       "year_low": 39.47,
       "year_high": 67.43,
       "history": [
@@ -2851,10 +2851,10 @@
         },
         {
           "date": "2026-12-25",
-          "close": 42.81
+          "close": 42.75
         }
       ],
-      "source_updated_at": "2026-12-25T02:29:48.451638+00:00",
+      "source_updated_at": "2026-12-25T14:42:32.006228+00:00",
       "fresh": true,
       "source": "NAVER",
       "name": "Silver",
@@ -6662,9 +6662,9 @@
   "derived": {
     "jpykrw100": {
       "name": "100 JPY/KRW",
-      "price": 823.94,
+      "price": 827.49,
       "unit": "원",
-      "day_pct": -0.41
+      "day_pct": 0.02
     }
   },
   "manual_funds": [
